@@ -1,7 +1,7 @@
 {
   "name": "brettcallaghan",
   "metadata": {
-    "description": "Brett Callaghan's Claude Code plugins: specs (spec-first authoring, grooming and retrospectives) and release (cutting releases with the release CLI)"
+    "description": "Brett Callaghan's Claude Code plugins: specs (spec-first authoring, technical writing and retrospectives) and release (cutting releases with the release CLI)"
   },
   "owner": {
     "name": "Brett Callaghan",
@@ -16,7 +16,7 @@
         "path": "plugin",
         "ref": "release/v0"
       },
-      "description": "Spec-first development — feature requirements, C4 architecture blueprints, ADRs, contracts, and standards. Skills to produce specs, and a CLI to navigate and maintain them. Take features from concept, to written specifications, to an implementation plan."
+      "description": "Spec-first development — feature requirements, C4 architecture blueprints, ADRs, contracts, and standards. Skills to produce specs, and a CLI to navigate and maintain them. Take features from concept to implementation-ready specifications."
     },
     {
       "name": "release",
